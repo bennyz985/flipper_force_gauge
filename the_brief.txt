@@ -1,0 +1,19 @@
+Problem Statement:
+I volunteer at a pinball museum performing maintenance and repair on the machines.  There isn't a good way for a new volunteer to easily tell empirically if a flipper is firing at the correct strength.  I want to build a hybrid software/hardware solution that acts as a force guague.
+
+The components and physical architecture:
+an accelerometer chip: https://www.sparkfun.com/sparkfun-triple-axis-accelerometer-breakout-kx134-qwiic.html
+a conector cable: https://www.sparkfun.com/qwiic-cable-grove-adapter-100mm.html
+a processor/ display: https://shop.m5stack.com/products/m5stack-cores3-lite-esp32s3-iot-dev-kit?variant=46532030497025
+
+The accelerometer will be fixed to the flipper by sliding it between the flipper bat and the flipper band.  When the flipper is fired the chip should register the force and output some easily human redable visual representation of the force of the flipper as it hits the top of its arc.
+
+
+Software Architecture and division of labor:
+I will be working on this project with two other individuals.  One is a senior backend software developer.  The other is a PHD mathmetician who will ultimately be in charge of the 'math engine' which uses the readings from the accelerometer to really do the 'under the hood' calculations.  My role on the project is to vibe code a solution that marrys the software and the hardware (i.e. the code that the hardware to run), and any type of chart/graphing that will be nesecary for the mathmetician to easily interpret the outputs of his math.  Ultimately we will probably want to get to a state where the display simply indicates a number, but I assume the mathmetician will need more complex/ rich data sets to visualize as he tweaks his math.
+
+
+Key considerations:
+- this will be developed locally on my machine and eventually published to github, but for the time being all development can be assumed to be done locally.
+- The math engine needs to be highly abstracted from the more rudimentary vibe coded framework so that the mathemetican doesn't have to root around in a number of different files/ locations in code.  The mathemetician is meant to create a formula, run the device to see the output of his formula and adjust the formula as needed.  The part the mathemetican needs to work on should be highly issolated/ abstraced from what I'm doing (i.e. the vibe coding).  
+-I also mentioned the senior software engineer as one of the colaborators.  His role will be reviewing both the architecture and cleanlienes of the software components.  This solution needs to be cleanly built with issolated components in a sensible architectural pattern.  It needs to follow best practices for integrating/orchestrating software and hardware components. If I show up with some hacked together software solution he will reject it. 

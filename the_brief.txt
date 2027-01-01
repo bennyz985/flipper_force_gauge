@@ -10,7 +10,7 @@ The accelerometer will be fixed to the flipper by sliding it between the flipper
 
 
 Software Architecture and division of labor:
-I will be working on this project with two other individuals.  One is a senior backend software developer.  The other is a PHD mathmetician who will ultimately be in charge of the 'math engine' which uses the readings from the accelerometer to really do the 'under the hood' calculations.  My role on the project is to vibe code a solution that marrys the software and the hardware (i.e. the code that the hardware to run), and any type of chart/graphing that will be nesecary for the mathmetician to easily interpret the outputs of his math.  Ultimately we will probably want to get to a state where the display simply indicates a number, but I assume the mathmetician will need more complex/ rich data sets to visualize as he tweaks his math.
+I will be working on this project with two other individuals.  One is a senior backend software developer.  The other is a PHD mathmetician who will ultimately be in charge of the 'math engine' which uses the readings from the accelerometer to really do the 'under the hood' calculations.  My role on the project is to vibe code a firmware solution, and any other type of chart/graphing UI components that will be nesecary for the mathmetician to easily interpret the outputs of his math.  Ultimately we will probably want to get to a state where the display simply indicates a number or a "strong/weak" indicator, but the mathmetician will need more complex/ rich data sets to visualize as he tweaks his math.
 
 
 Key considerations:
